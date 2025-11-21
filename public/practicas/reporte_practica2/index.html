@@ -1,0 +1,907 @@
+<!doctype html>
+<html
+  lang="es"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="light"
+  data-auto-appearance="true"><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8">
+  
+    <meta http-equiv="content-language" content="es">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color">
+
+  
+  
+    <title> &middot; Pagina Muy Epica</title>
+    <meta name="title" content=" &middot; Pagina Muy Epica">
+  
+
+  
+  
+    <meta name="description" content="Portafolio De Josue Gadiel Rodriguez Hernadnez">
+  
+  
+  
+  
+  <link rel="canonical" href="//localhost:1313/practicas/reporte_practica2/">
+  
+
+  
+  
+  
+
+  
+  <meta property="og:url" content="//localhost:1313/practicas/reporte_practica2/">
+  <meta property="og:site_name" content="Pagina Muy Epica">
+  <meta property="og:title" content="Pagina Muy Epica">
+  <meta property="og:description" content="Reporte de Proyecto: Biblioteca en Python (POO)
+Autor: Gadiel Rodriguez Matricula: 372927 Fecha: 17 de octubre de 2025 Materia: Paradigmas de la progrmacion
+INTRODUCCION
+Este reporte explica el proceso de modernizacion de un sistema de
+biblioteca. Originalmente, el sistema estaba hecho en lenguaje C usando un estilo de programacion estructurada. La nueva version se desarrollo en Python aplicando el paradigma de Programacion Orientada a Objetos (POO).
+El objetivo principal es demostrar las ventajas que ofrece la POO, como una mejor organizacion del codigo, y como facilita que el sistema pueda crecer y recibir mantenimiento a futuro. Para esto, se aplicaron sus conceptos fundamentales: clase, objeto, encapsulamiento, abstraccion, herencia y polimorfismo.">
+  <meta property="og:locale" content="es">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="practicas">
+
+  
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pagina Muy Epica">
+  <meta name="twitter:description" content="Reporte de Proyecto: Biblioteca en Python (POO)
+Autor: Gadiel Rodriguez Matricula: 372927 Fecha: 17 de octubre de 2025 Materia: Paradigmas de la progrmacion
+INTRODUCCION
+Este reporte explica el proceso de modernizacion de un sistema de
+biblioteca. Originalmente, el sistema estaba hecho en lenguaje C usando un estilo de programacion estructurada. La nueva version se desarrollo en Python aplicando el paradigma de Programacion Orientada a Objetos (POO).
+El objetivo principal es demostrar las ventajas que ofrece la POO, como una mejor organizacion del codigo, y como facilita que el sistema pueda crecer y recibir mantenimiento a futuro. Para esto, se aplicaron sus conceptos fundamentales: clase, objeto, encapsulamiento, abstraccion, herencia y polimorfismo.">
+
+  
+  
+  
+  
+    
+      
+    
+  
+    
+      
+    
+  
+    
+      
+    
+  
+  
+    
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="/css/main.bundle.min.142b3712f190133e5550fca4b95dbea5e59e2d0e7f324f2c3cde855857f8e28adf140e354d0fd5c308dec0b6b0f5b63c8c765b750ed3212bb1fced833ab36b5b.css"
+    integrity="sha512-FCs3EvGQEz5VUPykuV2&#43;peWeLQ5/Mk8sPN6FWFf44orfFA41TQ/VwwjewLaw9bY8jHZbdQ7TISux/O2DOrNrWw==">
+
+  
+  
+  <script
+    type="text/javascript"
+    src="/js/appearance.min.6f41174b3a05b680820fe08cadbfa5fb7a7ca347b76a0955cdc68b9d8aca1ce24f0547e138cea33bcc7904d551a90afcb1cc7f2d9fe8557075d501419046c08c.js"
+    integrity="sha512-b0EXSzoFtoCCD&#43;CMrb&#43;l&#43;3p8o0e3aglVzcaLnYrKHOJPBUfhOM6jO8x5BNVRqQr8scx/LZ/oVXB11QFBkEbAjA=="></script>
+  
+  
+  
+  
+  
+  
+    
+    <script src="/lib/zoom/zoom.min.umd.a527109b68c082a70f3697716dd72a9d5aa8b545cf800cecbbc7399f2ca6f6e0ce3e431f2062b48bbfa47c9ea42822714060bef309be073f49b9c0e30d318d7b.js" integrity="sha512-pScQm2jAgqcPNpdxbdcqnVqotUXPgAzsu8c5nyym9uDOPkMfIGK0i7&#43;kfJ6kKCJxQGC&#43;8wm&#43;Bz9JucDjDTGNew=="></script>
+  
+
+  
+  
+  
+    
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+    
+    <script
+      defer
+      type="text/javascript"
+      id="script-bundle"
+      src="/js/main.bundle.min.35f47889fc6a3c1a4a61584d7a5ced5dba0a4fc9af07b15bb6e660134b25ad0d6eee516605924230e64d184bfcc4f417ef710cc4eecf4cda2c6a944f4312f7d6.js"
+      integrity="sha512-NfR4ifxqPBpKYVhNelztXboKT8mvB7FbtuZgE0slrQ1u7lFmBZJCMOZNGEv8xPQX73EMxO7PTNosapRPQxL31g=="
+      data-copy="Copiar"
+      data-copied="Copiado"></script>
+  
+
+  
+  
+
+<script src="/lib/jquery/jquery.slim.min.b0dca576e87d7eaa5850ae4e61759c065786cdb6489d68fcc82240539eebd5da522bdb4fda085ffd245808c8fe2acb2516408eb774ef26b5f6015fc6737c0ea8.js" integrity="sha512-sNylduh9fqpYUK5OYXWcBleGzbZInWj8yCJAU57r1dpSK9tP2ghf/SRYCMj&#43;KsslFkCOt3TvJrX2AV/Gc3wOqA=="></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+  
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+  
+
+  
+  <script type="application/ld+json">
+  [{
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "Contenido de practicas",
+    "name": "",
+    "headline": "",
+    
+    "abstract": "\u003cp\u003eReporte de Proyecto: Biblioteca en Python (POO)\u003c\/p\u003e\n\u003cp\u003eAutor: Gadiel Rodriguez Matricula: 372927 Fecha: 17 de octubre de 2025 Materia: Paradigmas de la progrmacion\u003c\/p\u003e\n\u003cp\u003eINTRODUCCION\u003c\/p\u003e\n\u003cp\u003eEste reporte explica el proceso de modernizacion de un sistema de\u003c\/p\u003e\n\u003cp\u003ebiblioteca. Originalmente, el sistema estaba hecho en lenguaje C usando un estilo de programacion estructurada. La nueva version se desarrollo en Python aplicando el paradigma de Programacion Orientada a Objetos (POO).\u003c\/p\u003e\n\u003cp\u003eEl objetivo principal es demostrar las ventajas que ofrece la POO, como una mejor organizacion del codigo, y como facilita que el sistema pueda crecer y recibir mantenimiento a futuro. Para esto, se aplicaron sus conceptos fundamentales: clase, objeto, encapsulamiento, abstraccion, herencia y polimorfismo.\u003c\/p\u003e",
+    "inLanguage": "es",
+    "url" : "\/\/localhost:1313\/practicas\/reporte_practica2\/",
+    "author" : {
+      "@type": "Person",
+      "name": ""
+    },
+    
+    
+    
+    
+    
+    
+    
+    
+    "mainEntityOfPage": "true",
+    "wordCount": "1497"
+  }]
+  </script>
+
+
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+</head>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  <body class="flex flex-col h-screen m-auto leading-7 max-w-7xl px-6 sm:px-14 md:px-24 lg:px-32 text-lg bg-neutral text-neutral-900 dark:bg-neutral-800 dark:text-neutral scrollbar-thin scrollbar-track-neutral-200 scrollbar-thumb-neutral-400 dark:scrollbar-track-neutral-800 dark:scrollbar-thumb-neutral-600">
+    <div id="the-top" class="absolute flex self-center">
+      <a
+        class="px-3 py-1 text-sm -translate-y-8 rounded-b-lg bg-primary-200 focus:translate-y-0 dark:bg-neutral-600"
+        href="#main-content">
+        <span class="font-bold text-primary-600 pe-2 dark:text-primary-400">&darr;</span>
+        Ir al contenido
+      </a>
+    </div>
+    
+    
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div
+  class="main-menu flex items-center justify-between py-6 md:justify-start gap-x-3 pt-[2px] pr-2 md:pr-4 pb-[3px] pl-0">
+  
+  
+
+  <div class="flex flex-1 items-center justify-between">
+    <nav class="flex space-x-3">
+      
+        <a href="/" class="text-base font-medium">
+          Pagina Muy Epica
+        </a>
+      
+    </nav>
+    
+  <nav class="hidden md:flex items-center gap-x-5 md:ml-12 h-12">
+    
+      
+        
+  <a
+  href="/"
+  
+  class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+  aria-label="Inicio"
+  title="">
+  
+  
+    <p class="text-base font-medium">
+      Inicio
+    </p>
+  
+</a>
+
+
+
+      
+        
+  <a
+  href="/practicas/"
+  
+  class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+  aria-label="practicas"
+  title="">
+  
+  
+    <p class="text-base font-medium">
+      practicas
+    </p>
+  
+</a>
+
+
+
+      
+        
+  <a
+  href="https://github.com/ZyGadiel"
+  target="_blank"
+  class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+  aria-label="github"
+  title="">
+  
+  
+    <p class="text-base font-medium">
+      github
+    </p>
+  
+</a>
+
+
+
+      
+        
+  <a
+  href="https://www.instagram.com/is_gadieel/"
+  target="_blank"
+  class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+  aria-label="Insta"
+  title="">
+  
+  
+    <p class="text-base font-medium">
+      Insta
+    </p>
+  
+</a>
+
+
+
+      
+    
+
+    
+
+    
+
+    
+
+    
+      <div class=" flex items-center">
+        <button
+          id="appearance-switcher"
+          aria-label="Dark mode switcher"
+          type="button"
+          class="text-base hover:text-primary-600 dark:hover:text-primary-400">
+          <div class="flex items-center justify-center dark:hidden">
+            <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+          </div>
+          <div class="items-center justify-center hidden dark:flex">
+            <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+          </div>
+        </button>
+      </div>
+    
+  </nav>
+
+    
+  <div class="flex md:hidden items-center gap-x-5 md:ml-12 h-12">
+    <span></span>
+
+    
+
+    
+
+    
+
+    
+      <button
+        id="appearance-switcher-mobile"
+        aria-label="Dark mode switcher"
+        type="button"
+        class="text-base hover:text-primary-600 dark:hover:text-primary-400 me-1">
+        <div class="flex items-center justify-center dark:hidden">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M32 256c0-123.8 100.3-224 223.8-224c11.36 0 29.7 1.668 40.9 3.746c9.616 1.777 11.75 14.63 3.279 19.44C245 86.5 211.2 144.6 211.2 207.8c0 109.7 99.71 193 208.3 172.3c9.561-1.805 16.28 9.324 10.11 16.95C387.9 448.6 324.8 480 255.8 480C132.1 480 32 379.6 32 256z"/></svg>
+</span>
+        </div>
+        <div class="items-center justify-center hidden dark:flex">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 159.1c-53.02 0-95.1 42.98-95.1 95.1S202.1 351.1 256 351.1s95.1-42.98 95.1-95.1S309 159.1 256 159.1zM509.3 347L446.1 255.1l63.15-91.01c6.332-9.125 1.104-21.74-9.826-23.72l-109-19.7l-19.7-109c-1.975-10.93-14.59-16.16-23.72-9.824L256 65.89L164.1 2.736c-9.125-6.332-21.74-1.107-23.72 9.824L121.6 121.6L12.56 141.3C1.633 143.2-3.596 155.9 2.736 164.1L65.89 256l-63.15 91.01c-6.332 9.125-1.105 21.74 9.824 23.72l109 19.7l19.7 109c1.975 10.93 14.59 16.16 23.72 9.824L256 446.1l91.01 63.15c9.127 6.334 21.75 1.107 23.72-9.822l19.7-109l109-19.7C510.4 368.8 515.6 356.1 509.3 347zM256 383.1c-70.69 0-127.1-57.31-127.1-127.1c0-70.69 57.31-127.1 127.1-127.1s127.1 57.3 127.1 127.1C383.1 326.7 326.7 383.1 256 383.1z"/></svg>
+</span>
+        </div>
+      </button>
+    
+  </div>
+
+  </div>
+  
+  <div class="-my-2 md:hidden">
+    <div id="menu-button" class="block">
+      
+        <div class="cursor-pointer hover:text-primary-600 dark:hover:text-primary-400">
+          <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z"/></svg>
+</span>
+        </div>
+        <div
+          id="menu-wrapper"
+          class="fixed inset-0 z-30 invisible w-screen h-screen m-0 overflow-auto transition-opacity opacity-0 cursor-default bg-neutral-100/50 backdrop-blur-sm dark:bg-neutral-900/50 pt-[5px]">
+          <ul
+            class="flex space-y-2 mt-3 flex-col items-end w-full px-6 py-6 mx-auto overflow-visible list-none text-end max-w-7xl">
+            <li id="menu-close-button">
+              <span
+                class="cursor-pointer inline-block align-text-bottom hover:text-primary-600 dark:hover:text-primary-400">
+                <span class="relative block icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512"><path fill="currentColor" d="M310.6 361.4c12.5 12.5 12.5 32.75 0 45.25C304.4 412.9 296.2 416 288 416s-16.38-3.125-22.62-9.375L160 301.3L54.63 406.6C48.38 412.9 40.19 416 32 416S15.63 412.9 9.375 406.6c-12.5-12.5-12.5-32.75 0-45.25l105.4-105.4L9.375 150.6c-12.5-12.5-12.5-32.75 0-45.25s32.75-12.5 45.25 0L160 210.8l105.4-105.4c12.5-12.5 32.75-12.5 45.25 0s12.5 32.75 0 45.25l-105.4 105.4L310.6 361.4z"/></svg>
+</span>
+              </span>
+            </li>
+
+            
+              
+  <li class="mt-1">
+  <a
+    href="/"
+    
+    class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+    aria-label="Inicio"
+    title="">
+    
+    
+      <p class="text-bg font-bg">
+        Inicio
+      </p>
+    
+  </a>
+</li>
+
+
+
+            
+              
+  <li class="mt-1">
+  <a
+    href="/practicas/"
+    
+    class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+    aria-label="practicas"
+    title="">
+    
+    
+      <p class="text-bg font-bg">
+        practicas
+      </p>
+    
+  </a>
+</li>
+
+
+
+            
+              
+  <li class="mt-1">
+  <a
+    href="https://github.com/ZyGadiel"
+    
+      target="_blank"
+    
+    class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+    aria-label="github"
+    title="">
+    
+    
+      <p class="text-bg font-bg">
+        github
+      </p>
+    
+  </a>
+</li>
+
+
+
+            
+              
+  <li class="mt-1">
+  <a
+    href="https://www.instagram.com/is_gadieel/"
+    
+      target="_blank"
+    
+    class="flex items-center hover:text-primary-600 dark:hover:text-primary-400"
+    aria-label="Insta"
+    title="">
+    
+    
+      <p class="text-bg font-bg">
+        Insta
+      </p>
+    
+  </a>
+</li>
+
+
+
+            
+
+          </ul>
+          
+        </div>
+      
+    </div>
+  </div>
+
+</div>
+
+
+
+
+
+    
+    <div class="relative flex flex-col grow">
+      <main id="main-content" class="grow">
+        
+  
+  <article>
+    
+    
+
+    
+    <header id="single_header" class="mt-5 max-w-prose">
+      
+      <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        
+      </h1>
+      <div class="mt-1 mb-6 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+        
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+
+  
+    
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="0001-01-01T00:00:00&#43;00:00">1 de enero de 1</time><span class="px-2 text-primary-500">&middot;</span><span>1497 palabras</span>
+    
+
+    
+    
+  </div>
+
+  
+
+  
+  
+
+  
+  
+
+
+
+      </div>
+      
+        
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+    
+    
+<div class="flex author">
+  
+  <div class="place-self-center">
+    
+    
+    <div class="text-2xl sm:text-lg">
+</div>
+  </div>
+</div>
+
+  
+
+  
+
+  
+    <div class="mb-5"></div>
+  
+
+      
+    </header>
+
+    
+    <section class="flex flex-col max-w-full mt-0 prose dark:prose-invert lg:flex-row">
+      
+      
+      
+      
+      
+
+
+      <div class="min-w-0 min-h-0 max-w-fit">
+        
+
+        <div class="article-content max-w-prose mb-20">
+          <p>Reporte de Proyecto: Biblioteca en Python (POO)</p>
+<p>Autor: Gadiel Rodriguez Matricula: 372927 Fecha: 17 de octubre de 2025 Materia: Paradigmas de la progrmacion</p>
+<p>INTRODUCCION</p>
+<p>Este reporte explica el proceso de modernizacion de un sistema de</p>
+<p>biblioteca. Originalmente, el sistema estaba hecho en lenguaje C usando un estilo de programacion estructurada. La nueva version se desarrollo en Python aplicando el paradigma de Programacion Orientada a Objetos (POO).</p>
+<p>El objetivo principal es demostrar las ventajas que ofrece la POO, como una mejor organizacion del codigo, y como facilita que el sistema pueda crecer y recibir mantenimiento a futuro. Para esto, se aplicaron sus conceptos fundamentales: clase, objeto, encapsulamiento, abstraccion, herencia y polimorfismo.</p>
+<p>CONCEPTOS DE POO APLICADOS</p>
+<p>A continuacion, se explica cada concepto clave de la POO con un ejemplo de como se uso en el nuevo sistema de la biblioteca.</p>
+<p>1. Clase y Objeto</p>
+<p>Concepto: Una CLASE es como un plano o un molde. Define las</p>
+<p>caracteristicas (llamadas atributos) y los comportamientos (llamados metodos) que algo tendra. Por si sola, una clase no hace nada, solo es una definicion. Un OBJETO es la cosa real que se crea a partir de ese plano (la clase). Es una “instancia” de una clase, y ya tiene sus propios datos y puede realizar las acciones definidas en el plano.</p>
+<p>Ejemplo en el codigo: La clase Usuario es el plano que define como debe ser cualquier usuario de la biblioteca. usuario_juan es un objeto, es decir, un usuario concreto y real creado a partir de ese plano.</p>
+<p><strong>Definicion de la CLASE (el plano)</strong></p>
+<p>class Usuario: def <strong>init</strong>(self, nombre, usuario_id): self._nombre = nombre self._usuario_id = usuario_id self._items_prestados = []</p>
+<p>def mostrar_info(self):</p>
+<p><code>    </code>print(f&quot;ID: {self.usuario_id}, Nombre: {self.nombre}&quot;)</p>
+<p><strong>Creacion de un OBJETO (el usuario real)</strong></p>
+<p>usuario_juan = Usuario(“Juan Perez”, “user001”)</p>
+<p>1. Encapsulamiento</p>
+<p>Concepto: Este principio consiste en agrupar los datos (atributos) y los metodos que trabajan con esos datos dentro de una misma unidad, que es la clase. Ademas, busca ocultar los detalles internos de un objeto. Los datos se marcan como “privados” para que no se puedan modificar directamente desde fuera, protegiendolos de cambios accidentales o invalidos. Para acceder a ellos o modificarlos, se usan metodos publicos (getters y setters) que actuan como una barrera de control.</p>
+<p>Ejemplo en el codigo: En la clase Item, los atributos como _titulo y estado estan encapsulados (el guion bajo es una convencion para indicar que son “protegidos”). Si alguien quiere cambiar el estado de un item, debe usar el metodo setter @estado.setter. Este metodo revisa que el nuevo estado sea valido (“disponible” o “prestado”) antes de permitir el cambio, asegurando la integridad de los datos.</p>
+<p>class Item: def <strong>init</strong>(self, titulo, item_id, estado=“disponible”): self._titulo = titulo # Atributo encapsulado self._estado = estado # Atributo encapsulado</p>
+<p>@property</p>
+<p>def estado(self):</p>
+<p><code>    </code>return self._estado</p>
+<p>@estado.setter</p>
+<p>def estado(self, nuevo_estado):</p>
+<ul>
+<li>Este metodo controla que el nuevo estado sea valido</li>
+</ul>
+<p><code>    </code>if nuevo_estado in [&ldquo;disponible&rdquo;, &ldquo;prestado&rdquo;]:</p>
+<p><code>        </code>self._estado = nuevo_estado</p>
+<p><code>    </code>else:</p>
+<p><code>        </code>print(&ldquo;Error: Estado no valido.&rdquo;)</p>
+<p>1. Abstraccion</p>
+<p>Concepto: La abstraccion se enfoca en ocultar la complejidad y mostrar solo la funcionalidad esencial. Es como usar un control remoto: sabes que el boton de encendido prende la television, pero no necesitas conocer los circuitos internos que lo hacen funcionar. En POO, esto se logra con clases abstractas, que definen una interfaz comun (un conjunto de metodos obligatorios) para un grupo de clases hijas, sin decir como debe funcionar cada metodo.</p>
+<p>Ejemplo en el codigo: La clase Item es una clase base abstracta. Define que cualquier cosa que sea un “Item” en la biblioteca (como un libro o una revista) DEBE tener un metodo mostrar_info(). Sin embargo, la clase Item no implementa este metodo, solo lo declara. Esto obliga a las clases hijas, como Libro y Revista, a crear su propia version de mostrar_info(), garantizando que todos los items se puedan mostrar, aunque lo hagan de forma diferente.</p>
+<p>from abc import ABC, abstractmethod class Item(ABC): # … (otros metodos) …</p>
+<p>@abstractmethod</p>
+<p>def mostrar_info(self):</p>
+<ul>
+<li>Este metodo es abstracto, no tiene codigo.</li>
+<li>Obliga a las clases hijas a implementarlo.</li>
+</ul>
+<p><code>    </code>pass</p>
+<p>1. Herencia</p>
+<p>Concepto: La herencia es un mecanismo que permite que una clase nueva (llamada subclase o clase hija) adquiera los atributos y metodos de una clase ya existente (llamada superclase o clase padre). Esto es muy util para reutilizar codigo y crear una jerarquia logica. El hijo hereda todo lo del</p>
+<p>padre y ademas puede anadir sus propias caracteristicas o modificar las heredadas.</p>
+<p>Ejemplo en el codigo: Las clases Libro y Revista heredan de la clase Item. Gracias a esto, ambas reutilizan automaticamente los atributos titulo, item_id y estado, asi como sus metodos getter y setter. No hay que volver a escribir ese codigo. Libro solo se preocupa por anadir lo que le es especifico, como autor y genero.</p>
+<p><strong>‘Libro’ es la clase hija que hereda de la clase padre ‘Item’</strong></p>
+<p>class Libro(Item): def <strong>init</strong>(self, titulo, item_id, autor, genero): # Se llama al constructor de la clase padre (Item) para # inicializar los atributos que se heredan. super().__init__(titulo, item_id)</p>
+<ul>
+<li>Se anaden los atributos propios de Libro</li>
+</ul>
+<p><code>    </code>self._autor = autor</p>
+<p><code>    </code>self._genero = genero</p>
+<p>1. Polimorfismo</p>
+<p>Concepto: La palabra significa “muchas formas”. En POO, se refiere a la capacidad de los objetos de diferentes clases de responder a la misma llamada de metodo de maneras especificas para cada clase. Permite tratar a objetos distintos de la misma manera. Si tienes una lista de animales</p>
+<p>(perros, gatos, vacas) y a cada uno le pides que haga su sonido, el</p>
+<p>polimorfismo se encarga de que el perro ladre, el gato maulle y la vaca muja, aunque la orden (“haz tu sonido”) sea la misma para todos.</p>
+<p>Ejemplo en el codigo: Tanto la clase Libro como la clase Revista tienen un metodo que se llama exactamente igual: mostrar_info(). Si tenemos una lista con varios items (algunos libros, algunas revistas) y recorremos la lista llamando a item.mostrar_info(), Python automaticamente sabe que version del metodo ejecutar dependiendo de si el objeto es un Libro o una Revista.</p>
+<p><strong>En la clase Biblioteca</strong></p>
+<p>def mostrar_todos_los_items(self): for item in self._items: # POLIMORFISMO EN ACCION: # La misma llamada, item.mostrar_info(), se comporta # diferente si item es un Libro o una Revista. item.mostrar_info()</p>
+<p>COMPARACION: VERSION EN C vs.VERSION EN PYTHON (POO) Organizacion del Codigo</p>
+<p>Version en C (Estructurada): Los datos (en structs) y las funciones que los manipulan estan separados. Esto hace que la logica este dispersa y sea mas dificil de seguir.</p>
+<p>Version en Python (POO): Los datos (atributos) y la logica (metodos) estan agrupados en objetos. El codigo es mas ordenado, cohesivo y modular.</p>
+<p>Proteccion de Datos</p>
+<p>Version en C: No hay proteccion real. Cualquier funcion puede modificar los datos de una struct directamente, lo que puede causar errores dificiles de encontrar.</p>
+<p>Version en Python: El encapsulamiento protege los datos. Solo se puede acceder a ellos a traves de metodos controlados, lo que aumenta la seguridad y la integridad.</p>
+<p>Reutilizacion de Codigo</p>
+<p>Version en C: Muy baja. Si se quisiera anadir un nuevo tipo de item como “Mapa”, habria que crear nuevas structs y duplicar o modificar muchas funciones existentes.</p>
+<p>Version en Python: Muy alta. Gracias a la herencia, simplemente se crea una nueva clase Mapa que hereda de Item, reutilizando toda la logica base y anadiendo solo lo nuevo.</p>
+<p>Escalabilidad</p>
+<p>Version en C: Es dificil hacer crecer el sistema. Anadir nuevas funcionalidades a menudo requiere cambiar codigo en muchas partes, aumentando el riesgo de introducir errores.</p>
+<p>Version en Python: Es mucho mas sencillo. Es facil anadir nuevas clases o metodos sin afectar el codigo que ya existe, gracias a la modularidad y la abstraccion.</p>
+<p>CONCLUSIONES SOBRE LAS VENTAJAS DE POO</p>
+<p>La migracion del sistema de biblioteca a Python con POO demostro ser una decision muy acertada. Las ventajas mas importantes que se observaron fueron:</p>
+<p>Modularidad y Mantenimiento: El codigo esta organizado en clases logicas (Biblioteca, Usuario, Item). Cada clase es como una pieza independiente, lo que hace que sea mucho mas facil de mantener, depurar y entender. Si hay un error en la clase Usuario, no afectara a la clase Item.</p>
+<p>Reutilizacion de Codigo: La herencia fue el concepto mas poderoso para evitar repetir codigo. La logica comun para todos los items de la biblioteca se definio una sola vez en la clase Item, y las clases Libro y Revista la reutilizaron, ahorrando tiempo y esfuerzo.</p>
+<p>Flexibilidad y Escalabilidad: El sistema ahora es extremadamente flexible. Gracias al polimorfismo y la abstraccion, si en el futuro se necesita anadir “Peliculas” o “CDs”, solo se tendrian que crear nuevas clases que hereden de Item. El nucleo del sistema (prestamos, devoluciones, etc.) no necesitaria ninguna modificacion.</p>
+<p>Codigo mas Intuitivo: La POO permite modelar entidades y procesos del mundo real de una manera mas directa y natural. El codigo resultante es mas facil de leer y entender, ya que las interacciones como biblioteca.prestar_item(usuario, libro) reflejan claramente lo que esta sucediendo.</p>
+<p>En resumen, la Programacion Orientada a Objetos no es solo un conjunto de tecnicas, sino un cambio de mentalidad que guia hacia la creacion de software mas robusto, flexible y sostenible a largo plazo.</p>
+
+          
+          
+          
+        </div>
+        
+        
+
+        
+
+        
+
+      </div>
+
+      
+      
+        
+        
+          
+          
+        
+        
+        
+        <script
+          type="text/javascript"
+          src="/js/page.min.54b6f4371722649edbe871e431d8670d670878c22be8f36e229fe53cc9b786fe25a834def5e6de621f7a3e37b72bc8cd73839aa5ed907ed6cbd45cd3e1b0fa20.js"
+          integrity="sha512-VLb0NxciZJ7b6HHkMdhnDWcIeMIr6PNuIp/lPMm3hv4lqDTe9ebeYh96Pje3K8jNc4Oape2QftbL1FzT4bD6IA=="
+          data-oid="views_practicas\Reporte_Practica2.md"
+          data-oid-likes="likes_practicas\Reporte_Practica2.md"></script>
+      
+    </section>
+
+    
+    <footer class="pt-8 max-w-prose print:hidden">
+      
+  
+    
+    
+    
+    <div class="pt-8">
+      <hr class="border-dotted border-neutral-300 dark:border-neutral-600">
+      <div class="flex justify-between pt-3">
+        <span class="flex flex-col">
+          
+        </span>
+        <span class="flex flex-col items-end">
+          
+            <a
+              class="flex text-right text-neutral-700 hover:text-primary-600 dark:text-neutral dark:hover:text-primary-400"
+              href="/practicas/practica-1/">
+              <span class="leading-6">
+                Práctica 1&ensp;<span class="inline-block rtl:rotate-180">&rarr;</span>
+              </span>
+            </a>
+            
+              <span class="me-6 mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+                <time datetime="2025-11-21T00:00:00&#43;00:00">21 de noviembre de 2025</time>
+              </span>
+            
+          
+        </span>
+      </div>
+    </div>
+  
+
+
+      
+    </footer>
+  </article>
+
+        
+
+
+  
+
+
+
+
+
+
+<div
+  id="scroll-to-top"
+  class="fixed bottom-6 end-6 z-50 transform translate-y-4 opacity-0 duration-200">
+  <a
+    href="#the-top"
+    class="pointer-events-auto flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+    aria-label="Ir arriba"
+    title="Ir arriba">
+    &uarr;
+  </a>
+</div>
+
+      </main><footer id="site-footer" class="py-10 print:hidden">
+  
+  
+    
+  
+  <div class="flex items-center justify-between">
+    
+    
+      <p class="text-sm text-neutral-500 dark:text-neutral-400">
+          &copy;
+          2025
+          
+      </p>
+    
+
+    
+    
+      <p class="text-xs text-neutral-500 dark:text-neutral-400">
+        
+        
+        Desarrollada con <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://gohugo.io/" target="_blank" rel="noopener noreferrer">Hugo</a> &amp; <a class="hover:underline hover:decoration-primary-400 hover:text-primary-500"
+          href="https://blowfish.page/" target="_blank" rel="noopener noreferrer">Blowfish</a>
+      </p>
+    
+  </div>
+  
+    <script>
+      mediumZoom(document.querySelectorAll("img:not(.nozoom)"), {
+        margin: 24,
+        background: "rgba(0,0,0,0.5)",
+        scrollOffset: 0,
+      });
+    </script>
+  
+  
+  
+  <script
+    type="text/javascript"
+    src="/js/process.min.ee03488f19c93c2efb199e2e3014ea5f3cb2ce7d45154adb3399a158cac27ca52831db249ede5bb602700ef87eb02434139de0858af1818ab0fb4182472204a4.js"
+    integrity="sha512-7gNIjxnJPC77GZ4uMBTqXzyyzn1FFUrbM5mhWMrCfKUoMdsknt5btgJwDvh&#43;sCQ0E53ghYrxgYqw&#43;0GCRyIEpA=="></script>
+  
+  
+</footer>
+
+    </div>
+  </body>
+  
+</html>

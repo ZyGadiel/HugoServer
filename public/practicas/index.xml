@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Contenido de practicas on Portafolio Josue Gadiel</title>
+    <link>//localhost:1313/practicas/</link>
+    <description>Recent content in Contenido de practicas on Portafolio Josue Gadiel</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>es</language>
+    <copyright>© 2025 </copyright>
+    <lastBuildDate>Fri, 21 Nov 2025 00:00:00 +0000</lastBuildDate><atom:link href="//localhost:1313/practicas/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Práctica 1</title>
+      <link>//localhost:1313/practicas/practica-1/</link>
+      <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/practicas/practica-1/</guid>
+      <description>&lt;p&gt;index.md 2025-09-27&lt;/p&gt;
+&lt;p&gt;Elementos fundamentales de los lenguajes de programacion!&lt;a
+  href=&#34;Aspose.Words.6a20cb96-f817-4e4b-91fc-7e05139a5cb4.001.png&#34;&gt;ref1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;El objetivo de esta practica es reconocer los componentes basicos que forman parte de la mayoria de los lenguajes de programacion. &lt;figure&gt;&lt;img
+    class=&#34;my-0 rounded-md&#34;
+    loading=&#34;lazy&#34;
+    decoding=&#34;async&#34;
+    fetchpriority=&#34;low&#34;
+    alt=&#34;ref2&#34;
+    src=&#34;Aspose.Words.6a20cb96-f817-4e4b-91fc-7e05139a5cb4.002.png&#34;
+    &gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Nombres:&lt;figure&gt;&lt;img
+    class=&#34;my-0 rounded-md&#34;
+    loading=&#34;lazy&#34;
+    decoding=&#34;async&#34;
+    fetchpriority=&#34;low&#34;
+    alt=&#34;ref1&#34;
+    src=&#34;Aspose.Words.6a20cb96-f817-4e4b-91fc-7e05139a5cb4.001.png&#34;
+    &gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Son identificadores que permiten referirse a variables, constantes, funciones o clases dentro de un programa. Su funcion es dar un nombre simbolico a un valor o estructura en memoria. &lt;figure&gt;&lt;img
+    class=&#34;my-0 rounded-md&#34;
+    loading=&#34;lazy&#34;
+    decoding=&#34;async&#34;
+    fetchpriority=&#34;low&#34;
+    alt=&#34;&#34;
+    src=&#34;Aspose.Words.6a20cb96-f817-4e4b-91fc-7e05139a5cb4.003.png&#34;
+    &gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;Marcos de activacion&lt;figure&gt;&lt;img
+    class=&#34;my-0 rounded-md&#34;
+    loading=&#34;lazy&#34;
+    decoding=&#34;async&#34;
+    fetchpriority=&#34;low&#34;
+    alt=&#34;ref1&#34;
+    src=&#34;Aspose.Words.6a20cb96-f817-4e4b-91fc-7e05139a5cb4.001.png&#34;
+    &gt;&lt;/figure&gt;
+&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Práctica 2</title>
+      <link>//localhost:1313/practicas/practica-2/</link>
+      <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/practicas/practica-2/</guid>
+      <description>&lt;p&gt;Reporte de Proyecto: Biblioteca en Python (POO)&lt;/p&gt;
+&lt;p&gt;Autor: Gadiel Rodriguez Matricula: 372927 Fecha: 17 de octubre de 2025 Materia: Paradigmas de la progrmacion&lt;/p&gt;
+&lt;p&gt;INTRODUCCION&lt;/p&gt;
+&lt;p&gt;Este reporte explica el proceso de modernizacion de un sistema de&lt;/p&gt;
+&lt;p&gt;biblioteca. Originalmente, el sistema estaba hecho en lenguaje C usando un estilo de programacion estructurada. La nueva version se desarrollo en Python aplicando el paradigma de Programacion Orientada a Objetos (POO).&lt;/p&gt;
+&lt;p&gt;El objetivo principal es demostrar las ventajas que ofrece la POO, como una mejor organizacion del codigo, y como facilita que el sistema pueda crecer y recibir mantenimiento a futuro. Para esto, se aplicaron sus conceptos fundamentales: clase, objeto, encapsulamiento, abstraccion, herencia y polimorfismo.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Práctica 3</title>
+      <link>//localhost:1313/practicas/practica-3/</link>
+      <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/practicas/practica-3/</guid>
+      <description>&lt;p&gt;&lt;figure&gt;&lt;img
+    class=&#34;my-0 rounded-md&#34;
+    loading=&#34;lazy&#34;
+    decoding=&#34;async&#34;
+    fetchpriority=&#34;low&#34;
+    alt=&#34;&#34;
+    src=&#34;Aspose.Words.b6a691f5-a1d0-4da9-9e68-baa6cb4f80e7.001.jpeg&#34;
+    &gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Introducción&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;El objetivo de esta práctica fue preparar nuestro entorno de trabajo para programar en Haskell. Haskell es un lenguaje de programación &amp;ldquo;funcional&amp;rdquo;, lo que significa que aborda la solución de problemas de una manera diferente a otros lenguajes más comunes, enfocándose mucho en la transformación de datos.&lt;/p&gt;
+&lt;p&gt;La práctica se dividió en dos partes: primero, instalar todas las herramientas necesarias; y segundo, analizar una aplicación de ejemplo (una lista de tareas) para entender cómo funciona Haskell en la práctica.&lt;/p&gt;</description>
+      
+    </item>
+    
+    <item>
+      <title>Práctica 4</title>
+      <link>//localhost:1313/practicas/practica-4/</link>
+      <pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate>
+      
+      <guid>//localhost:1313/practicas/practica-4/</guid>
+      <description>&lt;h1 class=&#34;relative group&#34;&gt;Reporte Práctica IV: Paradigma Lógico
+    &lt;div id=&#34;reporte-práctica-iv-paradigma-lógico&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;
+    
+    &lt;span
+        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;
+        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#reporte-pr%c3%a1ctica-iv-paradigma-l%c3%b3gico&#34; aria-label=&#34;Ancla&#34;&gt;#&lt;/a&gt;
+    &lt;/span&gt;
+    
+&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Nombre:&lt;/strong&gt; Josue Gadiel Rodriguez Hernadnez
+&lt;strong&gt;Materia:&lt;/strong&gt; Paradigmas de Programación&lt;/p&gt;
+
+&lt;h2 class=&#34;relative group&#34;&gt;Introducción
+    &lt;div id=&#34;introducción&#34; class=&#34;anchor&#34;&gt;&lt;/div&gt;
+    
+    &lt;span
+        class=&#34;absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none&#34;&gt;
+        &lt;a class=&#34;text-primary-300 dark:text-neutral-700 !no-underline&#34; href=&#34;#introducci%c3%b3n&#34; aria-label=&#34;Ancla&#34;&gt;#&lt;/a&gt;
+    &lt;/span&gt;
+    
+&lt;/h2&gt;
+&lt;p&gt;El paradigma lógico se basa en definir relaciones entre objetos mediante hechos y reglas, dejando que la máquina deduzca las respuestas. En esta práctica utilizamos Prolog para explorar estos conceptos.&lt;/p&gt;</description>
+      
+    </item>
+    
+  </channel>
+</rss>

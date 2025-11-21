@@ -1,0 +1,64 @@
+baseURL = ""
+languageCode = "es-mx"
+title = "Portafolio Josue Gadiel"
+theme = "blowfish"
+
+defaultContentLanguage = "es"
+enableInlineShortcodes = true
+pluralizeListTitles = false
+
+[pagination]
+  pagerSize = 10
+
+[params.article]
+  showReadingTime = true
+  showDate = true
+  showAuthor = false
+
+[params.nav]
+  enabled = true
+  sticky = true
+  transparent = false
+
+[params]
+  description = "Una pagina medio hecha"
+  colorScheme = "pastel"
+  enableSearch = false
+  enableCodeCopy = true
+  heroStyle = "solid"
+  background_color_class = "bg-purple-300"
+  site_logo = ""
+
+[params.home]
+  STRT_TITLE = "Josue Gadiel"
+  STRT_SUBTITLE = "Desarrollador & Entusiasta de Hardware"
+
+[languages]
+  [languages.es]
+    languageName = "Español"
+    weight = 1
+
+[menu]
+  [[menu.main]]
+    name = "Inicio"
+    url = "/"
+    weight = 1
+    pre = "home"
+
+  [[menu.main]]
+    name = "Prácticas"
+    url = "/practicas/"
+    weight = 2
+    pre = "book"
+
+  [[menu.main]]
+    name = "GitHub"
+    url = "https://github.com/ZyGadiel"
+    weight = 3
+    pre = "github"
+
+  [[menu.main]]
+    name = "Instagram"
+    url = "https://www.instagram.com/is_gadieel/"
+    weight = 4
+    pre = "instagram"
