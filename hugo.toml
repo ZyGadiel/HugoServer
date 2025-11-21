@@ -1,5 +1,4 @@
-baseURL = "https://zygadiel.github.io/PaginaHugo/"
-languageCode = "es-mx"
+baseURL = "https://zygadiel.github.io/HugoServer/"
 title = "Portafolio Josue Gadiel"
 theme = "blowfish"
 
